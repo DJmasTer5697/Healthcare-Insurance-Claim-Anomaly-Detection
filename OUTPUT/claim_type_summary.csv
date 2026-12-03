@@ -1,0 +1,6 @@
+claim_type,total_claims,total_billed,average_billed,anomaly_count
+Outpatient,19132,88124222.67,4606.12,480
+Inpatient,10959,51631793.9,4711.36,293
+Pharmacy,9950,45559649.53,4578.86,240
+Emergency,5910,27014206.33,4570.93,156
+Dental,4049,18282699.06,4515.36,81
